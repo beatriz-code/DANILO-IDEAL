@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Ideal Car Multimarcas</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-zinc-950 p-6 text-zinc-300">
+
+    <!-- Header -->
+    <div class="max-w-5xl mx-auto mb-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-zinc-800 pb-6">
+        <div>
+            <div class="flex items-center gap-3 mb-2">
+                <!-- G30 Logo -->
+                <div class="bg-orange-500 text-black font-black italic px-3 py-1 rounded-md text-2xl tracking-tighter">
+                    G30
+                </div>
+                <h1 class="text-3xl font-bold text-white flex items-center gap-3">
+                    Ideal Car Multimarcas
+                </h1>
+            </div>
+            <div class="flex items-center gap-3 mt-2">
+                <span class="text-xs font-bold px-3 py-1 bg-orange-500/10 text-orange-500 rounded-full border border-orange-500/20 uppercase tracking-wider">
+                    Fase: Reestruturação Interna
+                </span>
+                <p class="text-zinc-500 text-sm">Painel de Acompanhamento • Atualizado a 16 de Abril, 2026</p>
+            </div>
+        </div>
+        <div class="flex gap-3">
+            <div class="bg-zinc-900 px-4 py-2 rounded-lg border border-zinc-800 text-sm font-bold text-zinc-300 shadow-xl">
+                <span class="text-zinc-500 font-medium mr-2">Modelo:</span> 
+                <span class="text-orange-500">Multimarcas</span>
+            </div>
+            <div class="bg-zinc-900 px-4 py-2 rounded-lg border border-zinc-800 text-sm font-bold text-zinc-300 shadow-xl">
+                <span class="text-zinc-500 font-medium mr-2">Responsável:</span>
+                <span class="text-orange-500">Danilo</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-5xl mx-auto space-y-6">
+        
+        <!-- Cadeia de Valor Resumo -->
+        <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-800 shadow-xl">
+            <h2 class="text-lg font-bold mb-4 flex items-center gap-2 text-white">
+                <i data-lucide="bar-chart-3" class="w-5 h-5 text-orange-500"></i>
+                Raio-X da Loja (Diagnóstico PPL)
+            </h2>
+
+            <!-- Tabela Interativa Cadeia de Valor -->
+            <div class="mb-6 bg-zinc-950 rounded-lg border border-zinc-700 overflow-hidden shadow-inner">
+                <div class="grid grid-cols-1 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-zinc-800">
+                    
+                    <!-- Marketing -->
+                    <div class="flex flex-col">
+                        <div class="bg-zinc-900 text-center py-2 border-b border-zinc-800">
+                            <h3 class="text-xs font-black text-white tracking-wider">MARKETING</h3>
+                        </div>
+                        <div class="p-3 space-y-2 flex-grow">
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Planej. Anúncios</span>
+                                <span class="bg-red-500 text-white font-bold px-2 py-0.5 rounded">0</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Vídeos e Reels</span>
+                                <span class="bg-red-500 text-white font-bold px-2 py-0.5 rounded">0</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Tráfego Pago (Google)</span>
+                                <span class="bg-red-500 text-white font-bold px-2 py-0.5 rounded">3</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Perf. Classificados</span>
+                                <span class="bg-amber-500 text-black font-bold px-2 py-0.5 rounded">5</span>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 p-3 flex justify-between items-center border-t border-zinc-800">
+                            <span class="text-xs font-bold text-zinc-500">MÉDIA</span>
+                            <span class="text-lg font-black text-red-500">1.1</span>
+                        </div>
+                    </div>
+
+                    <!-- Comercial -->
+                    <div class="flex flex-col">
+                        <div class="bg-zinc-900 text-center py-2 border-b border-zinc-800">
+                            <h3 class="text-xs font-black text-white tracking-wider">COMERCIAL</h3>
+                        </div>
+                        <div class="p-3 space-y-2 flex-grow">
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Metas/Resultados</span>
+                                <span class="bg-amber-500 text-black font-bold px-2 py-0.5 rounded">6</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Fluxo Ligações</span>
+                                <span class="bg-amber-500 text-black font-bold px-2 py-0.5 rounded">5</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Pré-vendas (Follow-up)</span>
+                                <span class="bg-amber-500 text-black font-bold px-2 py-0.5 rounded">5</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Venda Presencial</span>
+                                <span class="bg-emerald-500 text-black font-bold px-2 py-0.5 rounded">8</span>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 p-3 flex justify-between items-center border-t border-zinc-800">
+                            <span class="text-xs font-bold text-zinc-500">MÉDIA</span>
+                            <span class="text-lg font-black text-amber-500">6.0</span>
+                        </div>
+                    </div>
+
+                    <!-- Operacional -->
+                    <div class="flex flex-col">
+                        <div class="bg-zinc-900 text-center py-2 border-b border-zinc-800">
+                            <h3 class="text-xs font-black text-white tracking-wider">OPERACIONAL</h3>
+                        </div>
+                        <div class="p-3 space-y-2 flex-grow">
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Preparação</span>
+                                <span class="bg-emerald-500 text-black font-bold px-2 py-0.5 rounded">10</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Orçamentos/Prazos</span>
+                                <span class="bg-emerald-500 text-black font-bold px-2 py-0.5 rounded">9</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Pós Vendas</span>
+                                <span class="bg-amber-500 text-black font-bold px-2 py-0.5 rounded">7</span>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 p-3 flex justify-between items-center border-t border-zinc-800">
+                            <span class="text-xs font-bold text-zinc-500">MÉDIA</span>
+                            <span class="text-lg font-black text-emerald-500">8.6</span>
+                        </div>
+                    </div>
+
+                    <!-- Adm / Financeiro -->
+                    <div class="flex flex-col">
+                        <div class="bg-zinc-900 text-center py-2 border-b border-zinc-800">
+                            <h3 class="text-xs font-black text-white tracking-wider">ADM / FINANC</h3>
+                        </div>
+                        <div class="p-3 space-y-2 flex-grow">
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">RENAVE</span>
+                                <span class="bg-emerald-500 text-black font-bold px-2 py-0.5 rounded">10</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Impostos</span>
+                                <span class="bg-emerald-500 text-black font-bold px-2 py-0.5 rounded">9</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">F&I (Financiamento)</span>
+                                <span class="bg-emerald-500 text-black font-bold px-2 py-0.5 rounded">8</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs bg-zinc-900/50 p-2 rounded">
+                                <span class="text-zinc-400 truncate pr-2">Custos / Margem</span>
+                                <span class="bg-amber-500 text-black font-bold px-2 py-0.5 rounded">7</span>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-900 p-3 flex justify-between items-center border-t border-zinc-800">
+                            <span class="text-xs font-bold text-zinc-500">MÉDIA</span>
+                            <span class="text-lg font-black text-emerald-500">8.5</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3 class="text-xs font-bold text-zinc-500 mb-3 uppercase tracking-wider">Resumo das Notas por Pilar</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="p-4 rounded-lg bg-red-950/20 border border-red-900/50">
+                    <p class="text-xs text-red-500 font-bold uppercase mb-1">Marketing</p>
+                    <p class="text-2xl font-black text-red-400">1.1</p>
+                    <p class="text-xs text-red-500/70 mt-1">Foco Absoluto e Urgente</p>
+                </div>
+                <div class="p-4 rounded-lg bg-orange-950/20 border border-orange-900/50">
+                    <p class="text-xs text-orange-500 font-bold uppercase mb-1">Comercial</p>
+                    <p class="text-2xl font-black text-orange-400">6.0</p>
+                    <p class="text-xs text-orange-500/70 mt-1">Potencial de melhoria rápida</p>
+                </div>
+                <div class="p-4 rounded-lg bg-emerald-950/20 border border-emerald-900/50">
+                    <p class="text-xs text-emerald-500 font-bold uppercase mb-1">Operacional</p>
+                    <p class="text-2xl font-black text-emerald-400">8.6</p>
+                    <p class="text-xs text-emerald-500/70 mt-1">Checklist sólido e eficaz</p>
+                </div>
+                <div class="p-4 rounded-lg bg-emerald-950/20 border border-emerald-900/50">
+                    <p class="text-xs text-emerald-500 font-bold uppercase mb-1">ADM / Finan.</p>
+                    <p class="text-2xl font-black text-emerald-400">8.5</p>
+                    <p class="text-xs text-emerald-500/70 mt-1">Renave e Impostos alinhados</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prioridades Críticas -->
+        <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-800 shadow-xl">
+            <h2 class="text-lg font-bold mb-4 flex items-center gap-2 text-white">
+                <i data-lucide="alert-circle" class="w-5 h-5 text-orange-500"></i>
+                Plano de Ação e Próximas Etapas
+            </h2>
+            <div class="grid grid-cols-1 gap-4">
+                
+                <!-- Card 2 -->
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 rounded-lg border border-zinc-800 bg-zinc-950/50 hover:border-orange-500/50 transition-colors gap-4 group">
+                    <div class="flex items-start gap-3 flex-1 w-full">
+                        <div class="p-2 bg-zinc-900 rounded-lg border border-zinc-800 text-orange-500 mt-1 sm:mt-0 group-hover:bg-orange-500 group-hover:text-black transition-colors">
+                            <i data-lucide="users" class="w-5 h-5"></i>
+                        </div>
+                        <div class="w-full">
+                            <h3 class="font-bold text-zinc-100">Cadastro da Nova Equipa (Plataforma G30)</h3>
+                            <p class="text-sm text-zinc-400">Resp: <span class="font-medium text-orange-400">Danilo</span></p>
+                            <p class="text-xs text-zinc-500 mt-1 italic">Criar e-mails institucionais e registar o Novo Vendedor (início a 04/05) e o Jovem Aprendiz de MKT Digital.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-end gap-2 w-full sm:w-auto border-t sm:border-t-0 pt-3 sm:pt-0 border-zinc-800 self-start mt-2 sm:mt-0">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-bold border bg-zinc-800 text-zinc-400 border-zinc-700">
+                            Não Iniciado
+                        </span>
+                        <div class="flex items-center gap-1 text-xs text-zinc-500 font-medium whitespace-nowrap">
+                            <i data-lucide="clock" class="w-3 h-3"></i>
+                            Prazo: <span class="text-zinc-300">Até 04/05</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 rounded-lg border border-zinc-800 bg-zinc-950/50 hover:border-orange-500/50 transition-colors gap-4 group">
+                    <div class="flex items-start gap-3 flex-1 w-full">
+                        <div class="p-2 bg-zinc-900 rounded-lg border border-zinc-800 text-orange-500 mt-1 sm:mt-0 group-hover:bg-orange-500 group-hover:text-black transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </div>
+                        <div class="w-full">
+                            <h3 class="font-bold text-zinc-100">Agendar Reunião de Análise de Instagram</h3>
+                            <p class="text-sm text-zinc-400">Resp: <span class="font-medium text-orange-400">Beatriz (CS) / Danilo</span></p>
+                            <p class="text-xs text-zinc-500 mt-1 italic">Obrigatória a presença do novo Jovem Aprendiz de Marketing para alinhar o plano de ação visual.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-end gap-2 w-full sm:w-auto border-t sm:border-t-0 pt-3 sm:pt-0 border-zinc-800 self-start mt-2 sm:mt-0">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-bold border bg-red-950/50 text-red-400 border-red-900">
+                            A Agendar
+                        </span>
+                        <div class="flex items-center gap-1 text-xs text-zinc-500 font-medium whitespace-nowrap">
+                            <i data-lucide="clock" class="w-3 h-3"></i>
+                            Prazo: <span class="text-zinc-300">Pós-entrada equipa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 rounded-lg border border-zinc-800 bg-zinc-950/50 hover:border-orange-500/50 transition-colors gap-4 group">
+                    <div class="flex items-start gap-3 flex-1 w-full">
+                        <div class="p-2 bg-zinc-900 rounded-lg border border-zinc-800 text-orange-500 mt-1 sm:mt-0 group-hover:bg-orange-500 group-hover:text-black transition-colors">
+                            <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        </div>
+                        <div class="w-full">
+                            <h3 class="font-bold text-zinc-100">Avaliar participação no Summit Campinas</h3>
+                            <p class="text-sm text-zinc-400">Resp: <span class="font-medium text-orange-400">Danilo</span></p>
+                            <p class="text-xs text-zinc-500 mt-1 italic">Confirmar possibilidade de agenda devido à integração dos novos colaboradores em maio.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-end gap-2 w-full sm:w-auto border-t sm:border-t-0 pt-3 sm:pt-0 border-zinc-800 self-start mt-2 sm:mt-0">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-bold border bg-zinc-800 text-zinc-400 border-zinc-700">
+                            A Avaliar
+                        </span>
+                        <div class="flex items-center gap-1 text-xs text-zinc-500 font-medium whitespace-nowrap">
+                            <i data-lucide="clock" class="w-3 h-3"></i>
+                            Prazo: <span class="text-zinc-300">Brevemente</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Inicializar Ícones Lucide -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
